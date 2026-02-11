@@ -1,0 +1,8 @@
+Amrutpeth E-Commerce Website Prototype
+
+This project is a prototype version of the Amrutpeth E-Commerce website.
+
+The current live version of the website is already available at:
+https://amrutpeth.com/
+
+This repository contains a new implementation that is being developed as a replacement for the existing live website. The purpose of this prototype is to redesign, improve, and modernize the current system with better structure, performance, scalability, and maintainability...
